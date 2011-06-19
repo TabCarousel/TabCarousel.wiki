@@ -1,1 +1,10 @@
 Welcome to the TabCarousel wiki!
+
+## Example Sites (geared towards developers)
+
+* [NewRelic](http://www.newrelic.com/) - Open as many tabs as you want for your apps
+* [Twitter](http://www.twitter.com/) - Make a list of services you use, for example
+* Status sites:
+  * [GitHub](http://status.github.com/)
+  * [Heroku](http://status.heroku.com/)
+  * [Hoptoad](http://status.hoptoadapp.com/)
