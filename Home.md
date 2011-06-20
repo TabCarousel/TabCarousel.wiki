@@ -8,3 +8,5 @@ Welcome to the TabCarousel wiki!
   * [GitHub](http://status.github.com/)
   * [Heroku](http://status.heroku.com/)
   * [Hoptoad](http://status.hoptoadapp.com/)
+* Monitor your build service, such as CruiseControl
+* Packages with tracking information
