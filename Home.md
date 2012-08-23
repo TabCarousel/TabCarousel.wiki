@@ -9,9 +9,9 @@
   * A list of people you work with
   * A list of mentions of your company
 * Status sites:
+  * [Airbrake](http://status.airbrake.io/)
   * [GitHub](http://status.github.com/)
   * [Heroku](http://status.heroku.com/)
-  * [Hoptoad](http://status.hoptoadapp.com/)
 * Monitor your build service, such as CruiseControl
 * Packages with tracking information (UPS, Fedex, etc)
 * Weather
