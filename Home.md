@@ -1,3 +1,7 @@
+## Helping out
+
+Would you like to help us out with the extension?  Please take a look at [[Maintainer Documentation]].
+
 ## Good Uses for TabCarousel
 
 * Buses
