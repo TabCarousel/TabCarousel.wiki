@@ -1,5 +1,3 @@
-Merge `develop` to `master`
-
 ```
 npm install
 npx gulp
@@ -8,6 +6,8 @@ npx gulp
 Then zip up `dist/` as `TabCarousel.zip`.
 
 You can also visit `chrome://extensions/` and use "Load unpacked" to load `dist/` to do any final checks.
+
+Merge `develop` to `master`
 
 Then visit https://chrome.google.com/webstore/devconsole/UUID-OMITTED/ddldimidiliclngjipajmjjiakhbcohn/edit/package
 
