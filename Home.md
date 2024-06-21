@@ -1,3 +1,7 @@
+## Sponsorship :heart: 
+
+Please consider sponsoring this project at https://buymeacoffee.com/benjaminoakes
+
 ## Helping out
 
 Would you like to help us out with the extension?  Please take a look at [[Maintainer Documentation]].
